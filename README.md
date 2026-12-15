@@ -9,7 +9,7 @@ Desenvolvedor full-stack na [Sanyr Tecnologia](https://sanyr.com.br), em Santa L
 - **[SmartDesk — Projeto Help Desk](https://github.com/nandorochaba/projeto-help-desk)** — central de chamados, inventário de equipamentos de TI e dashboard operacional com dados reais ([demonstração publicada](https://smartdesk-helpdesk.vercel.app)). Next.js, TypeScript e Supabase.
 - **[SmartDesk API](https://github.com/nandorochaba/smartdesk-api)** — API REST independente de chamados e inventário com autenticação JWT, controle de permissões (RBAC), PostgreSQL, Drizzle ORM, testes automatizados e CI no GitHub Actions. Node.js e TypeScript.
 - **[Sanyr — documentação técnica](https://github.com/nandorochaba/App-Sanyr-Documentation)** — arquitetura da plataforma de agendamentos multi-tenant: decisões técnicas, autenticação e motor de horários.
-- **[Chronos Vision](https://github.com/nandorochaba/chronos_vision)** — vitrine e e-commerce demonstrativo de relógios com catálogo, carrinho e checkout. React e TypeScript.
+- **[PulseQueue](https://github.com/nandorochaba/PulseQueue)** — Plataforma SaaS de gerenciamento de filas BullMQ, processamento assíncrono, Dead Letter Queue, webhooks HMAC-SHA256 e observabilidade em tempo real.
 
 ## Stack
 
