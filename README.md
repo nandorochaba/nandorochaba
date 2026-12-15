@@ -14,7 +14,7 @@ Desenvolvedor full-stack na [Sanyr Tecnologia](https://sanyr.com.br), em Santa L
 
 React, Next.js, Vite, TypeScript, Tailwind CSS, Node.js, Fastify, Express, Python, PostgreSQL, MongoDB, Drizzle ORM, Prisma, Supabase, Docker, Vitest, n8n e Git.
 
-Ferramentas de IA no dia a dia: Cursor, Lovable, Bolt, v0 e Replit.
+Ferramentas de IA no dia a dia: Cursor, Lovable, Bolt, v0 e Replit, Neon 4.
 
 ## Contato
 
