@@ -4,7 +4,7 @@
 
 # Fernando Rocha
 
-### Founder @ Sanyr Tecnologia • Full Stack Software Engineer
+### Full Stack Software Engineer @ Sanyr Tecnologia
 
 <p>
 Building modern software focused on <strong>Artificial Intelligence</strong>,
@@ -57,7 +57,7 @@ Building modern software focused on <strong>Artificial Intelligence</strong>,
 Name: Fernando Rocha
 
 Role:
-  Founder @ Sanyr Tecnologia
+  Full Stack Software Engineer @ Sanyr Tecnologia
 
 Location:
   Brazil 🇧🇷
@@ -106,21 +106,27 @@ A modern SaaS platform built to simplify business management.
 
 # 📂 Featured Repositories
 
-### 🖤 Sanyr
+### 🍔 [Lanchonete Martins](https://github.com/nandorochaba/lanchonete-martins)
 
-Complete SaaS platform focused on scheduling and business management.
-
----
-
-### 💰 Finance App
-
-Personal finance management platform.
+Catálogo digital, gestão operacional e atendimento automatizado pelo WhatsApp — React, TypeScript, Vite e Supabase.
 
 ---
 
-### 🤖 AI Automation
+### 🖤 [Sanyr — Arquitetura e Documentação](https://github.com/nandorochaba/App-Sanyr-Documentation)
 
-Automation and Artificial Intelligence integrations.
+Plataforma SaaS multi-tenant de agendamentos: arquitetura, padrões de projeto e decisões técnicas documentadas.
+
+---
+
+### 🎧 [Projeto Help Desk](https://github.com/nandorochaba/projeto-help-desk)
+
+Central de chamados com automação de processos, inventário, base de conhecimento com IA e dashboards — Next.js e TypeScript.
+
+---
+
+### ⌚ [Chronos Vision](https://github.com/nandorochaba/chronos_vision)
+
+E-commerce de relógios com catálogo, carrinho e checkout — React e TypeScript.
 
 ---
 
